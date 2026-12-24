@@ -1,0 +1,8 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "phase": "initializing",
+  "packageName": "@michengai/agh-codex-suite-installer",
+  "canonicalId": "npm:@michengai/dsh-codex-suite-installer@1.0.140",
+  "sourceDigest": "sha256:e396d331e179dfb3addcf6bf9a325d259bc0c67fa380958e98e8be94e399028d",
+  "candidateDigest": "sha256:cf4db1d4d6b18b269d0f8dfe3b015b99834bbcef60285c6bd5a9f083e366b580"
+}
