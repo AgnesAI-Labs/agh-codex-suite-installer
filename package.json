@@ -1,0 +1,41 @@
+{
+  "name": "@michengai/agh-codex-suite-installer",
+  "version": "1.0.140",
+  "description": "轻量 Codex Suite 迁移助手：读取 AGH profile 的 agnes-lock.json，核对十一个成员是否按锁定版本安装并启用，并生成需由操作者执行的 agh 命令清单",
+  "license": "Apache-2.0",
+  "type": "module",
+  "keywords": [
+    "agh-plugin",
+    "codex-suite",
+    "profile",
+    "migration"
+  ],
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-codex-suite-installer/main",
+        "inject": [
+          "tools",
+          "skills"
+        ]
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ]
+  }
+}
